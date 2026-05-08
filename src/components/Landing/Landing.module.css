@@ -1,0 +1,131 @@
+.main {
+  min-height: 100vh;
+  position: relative;
+}
+
+.bgImage {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('https://images.unsplash.com/photo-1579033461387-adb478b02220?q=80&w=2574&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(180deg, rgba(11,12,16,0.2) 0%, rgba(11,12,16,0.9) 70%, rgba(11,12,16,1) 100%);
+  z-index: -1;
+}
+
+/* Navbar */
+.nav {
+  padding: 24px 60px;
+}
+.logoCircle {
+  width: 32px; height: 32px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.logoText {
+  color: white; font-weight: bold; font-size: 0.85rem;
+}
+.brand {
+  font-size: 1.25rem; font-weight: 700;
+}
+.navLinks {
+  font-size: 0.9rem; color: var(--text-main); font-weight: 500;
+}
+.navLinkActive {
+  color: var(--primary-light);
+  border-bottom: 2px solid var(--primary-light);
+  padding-bottom: 4px;
+}
+.iconBtn {
+  background: transparent; border: none; color: white; cursor: pointer; font-size: 1.2rem;
+}
+.navSignUpBtn {
+  padding: 10px 24px; border-radius: 20px;
+}
+
+/* Hero */
+.hero {
+  padding: 80px 60px 40px;
+  max-width: 800px;
+}
+.aiBadge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(124, 58, 237, 0.15);
+  color: #c4b5fd;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+.heroTitle {
+  font-size: 5rem; font-weight: 700; line-height: 1.1; margin-bottom: 24px;
+}
+.heroDesc {
+  font-size: 1.15rem; color: var(--text-muted); line-height: 1.6; max-width: 500px; margin-bottom: 40px;
+}
+.playCircle {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* Carousel */
+.carouselSection {
+  padding: 20px 60px;
+}
+.destCard {
+  min-width: 260px; height: 160px; border-radius: 16px; position: relative; overflow: hidden; cursor: pointer;
+}
+.destImg {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.destOverlay {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  padding: 16px;
+}
+.destName {
+  font-weight: 600; font-size: 1.1rem;
+}
+.destPrice {
+  font-size: 0.9rem; color: rgba(255,255,255,0.8);
+}
+.destDays {
+  background: rgba(0,0,0,0.5); padding: 4px 8px; border-radius: 8px; font-size: 0.75rem; backdrop-filter: blur(4px);
+}
+.arrowCircle {
+  width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+
+/* Features */
+.featuresSection {
+  padding: 0 60px 40px;
+}
+.featuresPanel {
+  padding: 24px 40px; background: var(--bg-card);
+}
+.featureItem {
+  flex: 1;
+}
+.featureTitle {
+  font-weight: 600; font-size: 0.95rem; margin-bottom: 4px;
+}
+.featureDesc {
+  font-size: 0.8rem; color: var(--text-muted); line-height: 1.4;
+}
+
+/* Widget */
+.widget {
+  position: absolute; right: 100px; top: 250px; padding: 20px; width: 220px;
+}
+.temp {
+  font-size: 2rem; font-weight: 600;
+}

@@ -1,0 +1,155 @@
+.layout {
+  display: flex;
+  height: 100%;
+  min-height: 100vh;
+  background: var(--bg-main);
+}
+
+.sidebar {
+  width: 260px;
+  background: var(--bg-sidebar);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border);
+}
+
+.logoArea {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 32px; padding: 0 16px;
+}
+.logoCircle {
+  width: 32px; height: 32px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;
+}
+.logoText {
+  color: white; font-weight: bold; font-size: 0.85rem;
+}
+.brandTitle {
+  font-size: 1.2rem; font-weight: 600;
+}
+.brandSubtitle {
+  font-size: 0.75rem; color: var(--text-muted);
+}
+
+.navArea {
+  display: flex; flex-direction: column; gap: 8px; flex: 1;
+}
+.navItem {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+.navItemActive {
+  color: white;
+  background: linear-gradient(90deg, rgba(124,58,237,0.2) 0%, transparent 100%);
+  border-left: 3px solid var(--primary);
+  font-weight: 600;
+}
+.navItemInactive {
+  color: var(--text-muted);
+  border-left: 3px solid transparent;
+  font-weight: 500;
+}
+.navItemInactive:hover {
+  background: rgba(255,255,255,0.02);
+  color: white;
+}
+.navIcon {
+  font-size: 1.2rem;
+}
+
+.premiumBox {
+  background: rgba(124,58,237,0.1); padding: 20px; border-radius: 16px; margin-bottom: 20px; border: 1px solid rgba(124,58,237,0.2);
+}
+.premiumTitle {
+  font-weight: 600; font-size: 0.95rem;
+}
+.premiumDesc {
+  font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px; line-height: 1.4;
+}
+
+.userProfile {
+  display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-top: 1px solid var(--border);
+}
+.userImg {
+  width: 36px; height: 36px; border-radius: 50%; object-fit: cover;
+}
+.userName {
+  font-size: 0.9rem; font-weight: 600;
+}
+.userStatus {
+  font-size: 0.75rem; color: var(--text-muted);
+}
+
+.mainContent {
+  flex: 1; padding: 32px 40px; overflow-y: auto;
+}
+
+/* Plan Form */
+.formHeader {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;
+}
+.backBtn {
+  padding: 8px 16px; font-size: 0.85rem;
+}
+.progressBar {
+  position: absolute; top: 16px; left: 40px; right: 40px; height: 2px; background: var(--border); z-index: 0;
+}
+.stepCircle {
+  width: 32px; height: 32px; border-radius: 50%; 
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 0.9rem;
+}
+.stepCircleActive {
+  background: var(--primary); color: white; border: none;
+}
+.stepCircleInactive {
+  background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border);
+}
+
+.gridCols2 {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+}
+.panelLeft {
+  padding: 32px; border: none; background: transparent;
+}
+.panelRight {
+  padding: 24px; background: var(--bg-sidebar); border: 1px solid var(--border);
+}
+
+.sliderContainer {
+  padding: 20px 16px; background: transparent; border: none;
+}
+.sliderTrack {
+  position: relative; height: 4px; background: var(--bg-card); border-radius: 2px; margin-top: 16px; margin-bottom: 8px;
+}
+.sliderFill {
+  position: absolute; left: 20%; right: 40%; height: 100%; background: var(--primary); border-radius: 2px;
+}
+.sliderThumb {
+  position: absolute; top: -6px; width: 16px; height: 16px; background: var(--primary-light); border-radius: 50%; border: 2px solid white; cursor: pointer;
+}
+
+.purposeBadge {
+  padding: 8px 16px; border-radius: 8px; font-size: 0.85rem; display: flex; align-items: center; gap: 6px; cursor: pointer;
+}
+.purposeActive {
+  background: rgba(124,58,237,0.15); border: 1px solid var(--primary); color: white;
+}
+.purposeInactive {
+  background: var(--bg-card); border: 1px solid var(--border); color: var(--text-muted);
+}
+
+.previewHero {
+  position: relative; border-radius: 16px; overflow: hidden; height: 220px; margin-bottom: 20px;
+}
+.previewOverlay {
+  position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.9)); padding: 16px 20px; display: flex; justify-content: space-between; align-items: flex-end;
+}
+.tagItem {
+  background: var(--bg-card); padding: 8px 12px; border-radius: 8px; font-size: 0.85rem; display: flex; align-items: center; gap: 6px;
+}
+.aiNotice {
+  background: linear-gradient(135deg, rgba(124,58,237,0.1), rgba(79,70,229,0.2)); padding: 20px; border-radius: 16px; position: relative; overflow: hidden; border: 1px solid rgba(124,58,237,0.3);
+}
